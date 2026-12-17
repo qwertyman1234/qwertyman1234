@@ -1,121 +1,140 @@
+<a name="top"></a>
+
+<p align="center"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/qwertyman1234/qwertyman1234/main/assets/hero-mobile.gif"><img src="https://raw.githubusercontent.com/qwertyman1234/qwertyman1234/main/assets/hero.gif" width="100%" alt="NAMAN GOD. Computer Science, Cybersecurity, Technology. Curiosity drives discovery. Building shapes the future."></picture></p>
+
 <p align="center">
-  <img src="nocturne-starfield-banner.gif" width="100%" />
+  <a href="https://github.com/qwertyman1234"><img src="https://raw.githubusercontent.com/qwertyman1234/qwertyman1234/main/assets/link-github.svg" width="112" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/naman-cyber/"><img src="https://raw.githubusercontent.com/qwertyman1234/qwertyman1234/main/assets/link-linkedin.svg" width="112" alt="LinkedIn"></a>
+  <a href="https://www.instagram.com/naman.n00s/"><img src="https://raw.githubusercontent.com/qwertyman1234/qwertyman1234/main/assets/link-instagram.svg" width="112" alt="Instagram"></a>
+  <!-- email button goes here: assets/link-email.svg -->
 </p>
- <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0d0d0d&height=220&section=header&text=NAMAN%20GOD&fontSize=65&fontColor=ffffff&fontAlignY=45&desc=ENGINEERING%20THE%20FUTURE.&descSize=14&descColor=999999&descAlignY=68" />
+<p align="center">
+  <a href="#person">PERSON</a> &nbsp;·&nbsp; <a href="#works">WORKS</a> &nbsp;·&nbsp; <a href="#identity">IDENTITY</a> &nbsp;·&nbsp; <a href="#signals">SIGNALS</a> &nbsp;·&nbsp; <a href="#contact">CONTACT</a>
+</p>
 
-<br/>
+<p align="center"><img src="https://raw.githubusercontent.com/qwertyman1234/qwertyman1234/main/assets/divider-comet.svg" width="100%" alt=""></p>
 
-**COMPUTER SCIENCE & ENGINEERING · CYBERSECURITY**
+<a name="person"></a>
 
-*Curious mind. Relentless builder. Future security leader.*
+<img src="https://raw.githubusercontent.com/qwertyman1234/qwertyman1234/main/assets/header-person.svg" width="100%" alt="01 / THE PERSON">
 
-<br/>
+### I like to understand what happens beneath the surface.
 
-[ GITHUB ](https://github.com/qwertyman1234) · [ LINKEDIN ](https://www.linkedin.com/in/naman-cyber/) · [ INSTAGRAM ](https://www.instagram.com/naman.n00s/) · [ EMAIL ](mailto:namangod0@gmail.com)
+I'm Naman, a Computer Science and Engineering student specialising in **Cybersecurity** at **MIT-ADT University**.
 
-</div>
+My interest sits where security meets software: how systems are built, how they can fail, and how to make them worthy of trust. I learn by experimenting and building, turning a question into something that runs, then improving it.
 
----
+> The long horizon: cybersecurity leadership, and one day the role of **Chief Information Security Officer**.
 
-<div align="center">
+<p align="center"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/qwertyman1234/qwertyman1234/main/assets/terminal-mobile.svg"><img src="https://raw.githubusercontent.com/qwertyman1234/qwertyman1234/main/assets/terminal.svg" width="100%" alt="Terminal introduction: Naman God, CSE Cybersecurity, MIT-ADT University. Learn, experiment, build, improve. Long-term goal: CISO."></picture></p>
 
-### 01 / THE PERSON
+<p align="center"><img src="https://raw.githubusercontent.com/qwertyman1234/qwertyman1234/main/assets/divider-constellation.svg" width="100%" alt=""></p>
 
-</div>
+<a name="works"></a>
 
-I'm Naman — a Computer Science and Engineering student exploring the intersection of cybersecurity, software engineering and emerging technologies.
+<img src="https://raw.githubusercontent.com/qwertyman1234/qwertyman1234/main/assets/header-works.svg" width="100%" alt="02 / SELECTED WORKS">
 
-I enjoy turning ambitious ideas into working products, experimenting with new technologies and understanding how things work beneath the surface.
+<a href="https://github.com/qwertyman1234/Saathi"><img src="https://raw.githubusercontent.com/qwertyman1234/qwertyman1234/main/assets/project-saathi.svg" width="100%" alt="Saathi"></a>
 
-My long-term vision is to build a career in cybersecurity leadership and become a **Chief Information Security Officer (CISO).**
+A health-insurance web app with tools for comparing policies, checking claims, finding coverage gaps and estimating costs, plus a chat assistant. Interface translations in English, Hindi and Marathi.
 
----
+<sub>TypeScript · React · Vite · Tailwind CSS · Firebase · Supabase · LLM APIs</sub> &nbsp;·&nbsp; <a href="https://github.com/qwertyman1234/Saathi"><b>View repository ↗</b></a>
 
-<div align="center">
+<br>
 
-### 02 / SELECTED WORKS
+<a href="https://github.com/qwertyman1234/Saathi-V2"><img src="https://raw.githubusercontent.com/qwertyman1234/qwertyman1234/main/assets/project-saathi-v2.svg" width="100%" alt="Saathi V2"></a>
 
-*Ideas transformed into experiments, systems and products.*
+The next iteration of Saathi. Adds an insurance document vault with text extraction, family profiles and form autofill, and an Express backend.
 
-</div>
+<sub>TypeScript · React · Tesseract.js · PDF.js · Express · MongoDB · Firebase</sub> &nbsp;·&nbsp; <a href="https://github.com/qwertyman1234/Saathi-V2"><b>View repository ↗</b></a>
 
-| PROJECT | DESCRIPTION | |
-|:---|:---|:---:|
-| **Saathi** | AI-powered health insurance assistance platform. | [↗](https://github.com/qwertyman1234/Saathi) |
-| **MPLAD** | Explainable AI-assisted public fund fraud detection. | [↗](https://github.com/qwertyman1234/MPLAD) |
-| **ELI** | A crowdsourced knowledge project with a golden retriever personality. | [↗](https://github.com/qwertyman1234/ELI-Golden-Retriever) |
-| **Saathi V2** | Continued development of the health insurance platform. | [↗](https://github.com/qwertyman1234/Saathi-V2) |
+<br>
 
----
+<a href="https://github.com/qwertyman1234/MPLAD"><img src="https://raw.githubusercontent.com/qwertyman1234/qwertyman1234/main/assets/project-mplad.svg" width="100%" alt="MPLAD"></a>
 
-<div align="center">
+Flags suspicious payments in the MPLAD public-fund scheme. Combines readable audit rules, an Isolation Forest and a vendor-collusion graph, so each flag comes with its reasons. Includes a review dashboard.
 
-### 03 / THE TOOLKIT
+<sub>Python · pandas · scikit-learn · NetworkX · Streamlit · Plotly</sub> &nbsp;·&nbsp; <a href="https://github.com/qwertyman1234/MPLAD"><b>View repository ↗</b></a>
 
-<img src="https://skillicons.dev/icons?i=python,c,html,css,js,ts,git,github,vscode,firebase,flutter,linux&theme=dark" />
+<br>
 
-<br/><br/>
+<a href="https://github.com/qwertyman1234/ELI-Golden-Retriever"><img src="https://raw.githubusercontent.com/qwertyman1234/qwertyman1234/main/assets/project-eli.svg" width="100%" alt="ELI Golden Retriever"></a>
 
-**AREAS OF EXPLORATION**
+A crowdsourced encyclopedia where an enthusiastic golden retriever explains big ideas. Open to contributions, with automated checks on new entries.
 
-`CYBERSECURITY` · `ARTIFICIAL INTELLIGENCE` · `CLOUD SECURITY` · `SOFTWARE ENGINEERING`
+<sub>Markdown · GitHub Actions</sub> &nbsp;·&nbsp; <a href="https://github.com/qwertyman1234/ELI-Golden-Retriever"><b>View repository ↗</b></a>
 
-</div>
+<br>
 
----
+<details>
+<summary><b>Also in orbit</b></summary>
+<br>
 
-<div align="center">
+**[Health Insurance Saathi](https://github.com/qwertyman1234/Health-Insurance-Saathi)**: a take on Saathi that runs its assistant on a local Ollama model, so prompts stay on the machine.
 
-### 04 / GITHUB ACTIVITY
+</details>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=qwertyman1234&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=ffffff&text_color=999999&icon_color=ffffff&include_all_commits=true" />
+<p align="center"><img src="https://raw.githubusercontent.com/qwertyman1234/qwertyman1234/main/assets/nocturne-starfield.gif" width="100%" alt=""></p>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=qwertyman1234&layout=compact&hide_border=true&bg_color=0d0d0d&title_color=ffffff&text_color=999999" />
+<a name="identity"></a>
 
-<br/><br/>
+<img src="https://raw.githubusercontent.com/qwertyman1234/qwertyman1234/main/assets/header-identity.svg" width="100%" alt="03 / TECHNICAL IDENTITY">
 
-<img width="85%" src="https://streak-stats.demolab.com?user=qwertyman1234&hide_border=true&background=0D0D0D&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=999999&dates=666666" />
+| | Used in my public projects |
+|:--|:--|
+| **Languages** | Python · TypeScript · JavaScript · HTML · CSS |
+| **Interface** | React · Vite · Tailwind CSS · Streamlit |
+| **Data & services** | Firebase · Supabase · MongoDB · Express |
+| **Analysis** | pandas · scikit-learn · NetworkX · Plotly |
+| **Workflow** | Git · GitHub · GitHub Actions |
 
-</div>
+| | Learning and exploring |
+|:--|:--|
+| **Security** | Cybersecurity · Cloud Security |
+| **Intelligence** | Artificial Intelligence |
+| **Craft** | C · Flutter · Software Engineering |
+| **Horizon** | Emerging technologies · Space · Future civilizations |
 
----
+<p align="center"><img src="https://raw.githubusercontent.com/qwertyman1234/qwertyman1234/main/assets/divider-dense.svg" width="100%" alt=""></p>
 
-<div align="center">
+<a name="signals"></a>
 
-### 05 / THE DIGITAL FOOTPRINT
+<img src="https://raw.githubusercontent.com/qwertyman1234/qwertyman1234/main/assets/header-signals.svg" width="100%" alt="04 / SIGNALS">
 
-<img src="https://raw.githubusercontent.com/qwertyman1234/qwertyman1234/output/github-contribution-grid-snake-dark.svg" width="100%" />
+<img src="https://raw.githubusercontent.com/qwertyman1234/qwertyman1234/output/stats.svg" width="100%" alt="Contribution totals and streaks">
 
-</div>
+<img src="https://raw.githubusercontent.com/qwertyman1234/qwertyman1234/output/calendar.svg" width="100%" alt="Contribution calendar">
 
----
+<img src="https://raw.githubusercontent.com/qwertyman1234/qwertyman1234/output/languages.svg" width="100%" alt="Most used languages">
 
-<div align="center">
+<details>
+<summary><b>Activity timeline</b></summary>
+<br>
 
-### 06 / BEYOND THE CODE
+<img src="https://raw.githubusercontent.com/qwertyman1234/qwertyman1234/output/activity.svg" width="100%" alt="Recent public activity">
 
-*Not everything worth exploring fits inside a code editor.*
+</details>
 
-Technology · Space · Artificial Intelligence · Future Civilizations · Cybersecurity
+<img src="https://raw.githubusercontent.com/qwertyman1234/qwertyman1234/output/snake.svg" width="100%" alt="Contribution snake animation">
 
-<br/>
+<p align="center"><sub>Drawn from GitHub data by this repository's own workflow, refreshed about twice a day.</sub></p>
 
-**CURRENT MINDSET**
+<p align="center"><img src="https://raw.githubusercontent.com/qwertyman1234/qwertyman1234/main/assets/divider-comet.svg" width="100%" alt=""></p>
 
-`LEARN → EXPERIMENT → BUILD → IMPROVE`
+<a name="contact"></a>
 
-<br/><br/>
+<img src="https://raw.githubusercontent.com/qwertyman1234/qwertyman1234/main/assets/header-contact.svg" width="100%" alt="05 / OPEN CHANNEL">
 
-### HAVE SOMETHING INTERESTING IN MIND?
+<p align="center">Have something interesting in mind? A project, a security question, an idea about the future.<br>Find me through any of the channels below.</p>
 
-<a href="mailto:namangod0@gmail.com">LET'S CONNECT ↗</a>
+<p align="center">
+  <a href="https://github.com/qwertyman1234"><img src="https://raw.githubusercontent.com/qwertyman1234/qwertyman1234/main/assets/link-github.svg" width="112" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/naman-cyber/"><img src="https://raw.githubusercontent.com/qwertyman1234/qwertyman1234/main/assets/link-linkedin.svg" width="112" alt="LinkedIn"></a>
+  <a href="https://www.instagram.com/naman.n00s/"><img src="https://raw.githubusercontent.com/qwertyman1234/qwertyman1234/main/assets/link-instagram.svg" width="112" alt="Instagram"></a>
+  <!-- email button goes here: assets/link-email.svg -->
+</p>
 
-<br/><br/>
+<p align="center"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/qwertyman1234/qwertyman1234/main/assets/footer-mobile.gif"><img src="https://raw.githubusercontent.com/qwertyman1234/qwertyman1234/main/assets/footer.gif" width="100%" alt="The universe is too interesting to stop exploring."></picture></p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0d0d0d&height=110&section=footer" />
-
-<sub>DESIGNED WITH INTENTION. BUILT WITH CURIOSITY.</sub>
-
-</div>
+<p align="center"><sub>DESIGNED WITH INTENTION. BUILT WITH CURIOSITY.</sub><br><br><a href="#top">↑ Return to orbit</a></p>
