@@ -34,6 +34,17 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           outputs: dist/snake.svg?color_snake=#FFFFFF&color_dots=#161616,#3d3d3d,#6b6b6b,#9d9d9d,#d0d0d0
 
+      - name: Give the snake a dark panel
+        run: |
+          python3 - <<'PY'
+          import re
+          path = "dist/snake.svg"
+          svg = open(path).read()
+          x, y, w, h = re.search(r'viewBox="([^"]+)"', svg).group(1).split()
+          panel = f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="10" fill="#0B0B0B"/>'
+          open(path, "w").write(re.sub(r"(<svg[^>]*>)", lambda m: m.group(1) + panel, svg, count=1))
+          PY
+
       - name: Publish to the output branch
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
