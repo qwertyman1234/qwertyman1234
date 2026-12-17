@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="nocturne-starfield-banner.gif" width="100%" />
+</p>
  <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0d0d0d&height=220&section=header&text=NAMAN%20GOD&fontSize=65&fontColor=ffffff&fontAlignY=45&desc=ENGINEERING%20THE%20FUTURE.&descSize=14&descColor=999999&descAlignY=68" />
